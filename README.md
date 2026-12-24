@@ -211,5 +211,5 @@ Please ensure that no confidential, personally identifiable, or organization-sen
 📍 West Bengal, India
 
 <p align="center">
-  <strong>⭐ If you find this project useful, consider giving this repository a star!</strong>
+  <strong>⭐ If you find this project useful, consider giving this repository a star</strong>
 </p>
