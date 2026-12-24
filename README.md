@@ -97,13 +97,13 @@ The dashboard includes interactive slicers that allow users to explore specific 
 ### Education Filter
 
 <p align="center">
-  <img src="Slicers_pb_1.jpeg" width="40%" alt="Education Filter" />
+  <img src="Slicers_pb_1.jpeg" width="60%" alt="Education Filter" />
 </p>
 
 ### Additional Filters
 
 <p align="center">
-  <img src="Slicers_pb_2.jpeg" width="30%" alt="Gender, Marital Status and Business Travel Filters" />
+  <img src="Slicers_pb_2.jpeg" width="20%" alt="Gender, Marital Status and Business Travel Filters" />
 </p>
 
 ### 🔄 Clear All Slicers
