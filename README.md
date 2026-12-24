@@ -74,17 +74,17 @@ Use these slicers to explore different employee groups and see how the dashboard
 
 ### Education filter
 
-![Education slicer](assets/Slicers_pb_1.webp)
+![Education slicer](Slicers_pb_1.jpeg)
 
 ### Other slicers
 
-![Gender, marital status and business travel slicers](assets/Slicers_pb_2.webp)
+![Gender, marital status and business travel slicers](Slicers_pb_2.jpeg)
 
 ## 🔄 Clear All Slicers
 
 The report includes a **Clear all slicers** button to reset the applied selections and return to an unfiltered view.
 
-![Clear all slicers button](assets/Macro_pb.webp)
+![Clear all slicers button](Macro_pb.jpeg)
 
 ## 🧰 Tools & Technologies
 
@@ -142,12 +142,6 @@ This repository is intended for project demonstration and learning. Review the s
 ## 👨‍💻 Author
 
 **Jahir Mondal**  
-AI/ML Undergraduate | Python Developer
-
-- **GitHub:** [JahirMondal](https://github.com/JahirMondal)
-- **LinkedIn:** [Jahir Mondal](https://www.linkedin.com/in/jahir-mondal-667865326)
-
----
 
 <div align="center">
 
