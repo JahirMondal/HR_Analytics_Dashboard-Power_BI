@@ -1,31 +1,44 @@
-<div align="center">
+# 📊 HR Analytics Dashboard | Power BI
 
-# 📊 HR Analytics Dashboard — Power BI
+<p align="center">
+  <strong>An Interactive Human Resources Analytics & Employee Attrition Dashboard</strong>
+</p>
 
-**An interactive Human Resources analytics dashboard for exploring employee attrition, workforce demographics, job satisfaction, and department-level trends.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Microsoft-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data-Analytics-blue?style=for-the-badge" />
+</p>
 
-</div>
+<p align="center">
+  <img src="Powerbi_dashboard.jpeg" width="100%" alt="HR Analytics Power BI Dashboard" />
+</p>
 
 ---
 
 ## 📌 Project Overview
 
-This project presents an **HR Analytics Dashboard built with Microsoft Power BI**. It uses an employee dataset to help explore workforce composition and understand patterns associated with employee attrition.
+The **HR Analytics Dashboard** is an interactive data visualization project developed using **Microsoft Power BI** to analyze employee demographics, workforce distribution, job satisfaction, and employee attrition.
 
-The report includes interactive slicers, KPI cards, and visual analysis across age groups, departments, job roles, education fields, and job satisfaction. The dashboard is designed to let users filter the workforce and examine the resulting metrics.
+This dashboard transforms raw HR data into meaningful insights through interactive KPI cards, charts, and slicers, helping users explore workforce trends and identify patterns associated with employee attrition.
 
-> **Dashboard screenshot note:** The preview below shows the report with the **Male** and **High School** selections active. The six screenshots referenced in this README should be uploaded to the repository's `assets/` folder using the exact filenames shown in the Repository Structure section.
+### 🎯 Project Objectives
 
-## 🖥️ Dashboard Preview
+- Analyze employee attrition patterns.
+- Understand workforce demographics by age and gender.
+- Compare department-wise and job role-wise attrition.
+- Explore employee job satisfaction levels.
+- Monitor key HR performance indicators.
+- Enable interactive data exploration using slicers.
 
-![HR Analytics Dashboard](Powerbi_dashboard.jpeg)
+---
 
-## 🎯 Key Performance Indicators
+## 📊 Key Performance Indicators (KPIs)
 
-The dashboard screenshot above shows the following values for its currently selected view (**Male + High School**):
+The dashboard displays the following KPIs based on the currently selected filters (**Male + High School**).
 
-| KPI | Dashboard value |
-|---|---:|
+| KPI | Dashboard Value |
+|:---|---:|
 | Total Employees | 110 |
 | Total Attrition | 20 |
 | Attrition Rate | 18.18% |
@@ -33,118 +46,174 @@ The dashboard screenshot above shows the following values for its currently sele
 | Average Age | 32 |
 | Average Monthly Pay | 5,564 |
 
-### Dataset-wide context
+<p align="center">
+  <img src="KPIs_powerbi.jpeg" width="100%" alt="HR Dashboard KPI Cards" />
+</p>
 
-The supplied Excel workbook contains **1,470 employee records**. Across the full dataset, **237 employees** have `Attrition = Yes` and **1,233** have `Attrition = No`, giving an overall attrition rate of approximately **16.12%**.
+### 📈 Overall Dataset Statistics
 
-| Metric | Full dataset |
-|---|---:|
-| Employee records | 1,470 |
-| Attrition = Yes | 237 |
-| Attrition = No | 1,233 |
-| Overall attrition rate | 16.12% |
+The complete dataset contains 1,470 employee records.
 
-**Important:** The dashboard KPIs and the dataset-wide figures above represent different scopes. The dashboard screenshot is filtered to Male + High School; the dataset-wide figures are calculated from all rows in the Excel source.
+| Metric | Value |
+|:---|---:|
+| Total Employees | 1,470 |
+| Employees Left (Attrition = Yes) | 237 |
+| Active Employees (Attrition = No) | 1,233 |
+| Overall Attrition Rate | 16.12% |
 
-![KPI cards](KPIs_powerbi.jpeg)
+**Note:** The KPI values above represent the filtered dashboard view (Male + High School), whereas the dataset statistics represent all 1,470 employee records.
 
-## 📈 Dashboard Analysis
+---
 
-The report contains visual sections for:
+## 📈 Dashboard Analysis & Visualizations
 
-- **Employees by Age Group & Gender** — workforce distribution across age bands.
-- **Attrition by Age** — explores how attrition is distributed across employee ages.
-- **Department-wise Attrition** — compares attrition across R&D, Sales, and HR.
-- **Attrition Rate by Job Role** — compares attrition rates across job roles.
-- **Job Satisfaction Rating** — displays satisfaction ratings by job role.
-- **Attrition by Education Field** — compares attrition across education fields.
+The dashboard provides multiple visual perspectives to understand employee behavior and organizational trends.
 
-![Charts and Data Visuals](Charts%20%26%20Data%20Visuals_pb.jpeg)
+| Visualization | Description |
+|:---|:---|
+| Employees by Age Group & Gender | Analyzes workforce distribution across age groups and gender. |
+| Attrition by Age | Explores employee attrition across different age groups. |
+| Department-wise Attrition | Compares employee attrition across R&D, Sales, and HR. |
+| Attrition Rate by Job Role | Identifies differences in attrition rates across job roles. |
+| Job Satisfaction Rating | Examines employee satisfaction levels by job role. |
+| Attrition by Education Field | Analyzes attrition across different educational backgrounds. |
+
+<p align="center">
+  <img src="Charts & Data Visuals_pb.jpeg" width="100%" alt="HR Analytics Charts and Visualizations" />
+</p>
+
+---
 
 ## 🎛️ Interactive Filters & Slicers
 
-The dashboard provides interactive controls to filter the report:
+The dashboard includes interactive slicers that allow users to explore specific employee segments.
 
+**Available Filters:**
 - Education
 - Gender
 - Marital Status
 - Business Travel
 
-Use these slicers to explore different employee groups and see how the dashboard visuals and KPI values respond.
+### Education Filter
 
-### Education filter
+<p align="center">
+  <img src="Slicers_pb_1.jpeg" width="85%" alt="Education Filter" />
+</p>
 
-![Education slicer](Slicers_pb_1.jpeg)
+### Additional Filters
 
-### Other slicers
+<p align="center">
+  <img src="Slicers_pb_2.jpeg" width="85%" alt="Gender, Marital Status and Business Travel Filters" />
+</p>
 
-![Gender, marital status and business travel slicers](Slicers_pb_2.jpeg)
+### 🔄 Clear All Slicers
 
-## 🔄 Clear All Slicers
+A dedicated **Clear All Slicers** button allows users to reset the applied filters and return to the default dashboard view.
 
-The report includes a **Clear all slicers** button to reset the applied selections and return to an unfiltered view.
+<p align="center">
+  <img src="Macro_pb.jpeg" width="85%" alt="Clear All Slicers Button" />
+</p>
 
-![Clear all slicers button](Macro_pb.jpeg)
+---
 
-## 🧰 Tools & Technologies
+## 🛠️ Tools & Technologies
 
-| Tool | Purpose |
-|---|---|
-| Microsoft Power BI Desktop | Dashboard development and data visualization |
-| Microsoft Excel | Source dataset |
-| Power Query / Power BI data preparation | Data loading and preparation within the report |
-| DAX | Power BI measures and calculations, where implemented in the report |
+| Technology | Purpose |
+|:---|:---|
+| Microsoft Power BI Desktop | Dashboard development and visualization |
+| Microsoft Excel | Data source and dataset management |
+| Power Query | Data loading and preparation |
+| DAX | Measures and analytical calculations, where implemented |
 
-## 🗂️ Repository Structure
+---
 
-Keep the files in the following locations and use the exact screenshot filenames:
+## 📂 Repository Structure
 
 ```text
 HR-Analytics-Dashboard/
 │
 ├── README.md
+│
 ├── HR_Analytics_Dashboard_PowerBi_Project.pbix
+│
 ├── Company_Data_PowerBi_Project.xlsx
 │
 └── assets/
-    ├── Powerbi_dashboard.webp
-    ├── KPIs_powerbi.webp
-    ├── Slicers_pb_1.webp
-    ├── Slicers_pb_2.webp
-    ├── Charts & Data Visuals_pb.webp
-    └── Macro_pb.webp
+    ├── Powerbi_dashboard.jpeg
+    ├── KPIs_powerbi.jpeg
+    ├── Slicers_pb_1.jpeg
+    ├── Slicers_pb_2.jpeg
+    ├── Charts & Data Visuals_pb.jpeg
+    └── Macro_pb.jpeg
 ```
 
-## 🚀 How to Open the Project
+**Important:** Keep the image filenames and extensions consistent with the actual files uploaded to your repository. The image references in this README must point to the correct locations.
 
-1. Download or clone this repository.
-2. Install **Microsoft Power BI Desktop**.
+---
+
+## 🚀 How to Run the Project
+
+Follow these steps to explore the dashboard:
+
+1. Clone or download this repository.
+2. Install [Microsoft Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop).
 3. Open `HR_Analytics_Dashboard_PowerBi_Project.pbix`.
-4. If Power BI asks for the source workbook, select `Company_Data_PowerBi_Project.xlsx` from the repository folder.
-5. Explore the report using the available slicers.
-6. Use **Clear all slicers** to reset the filters.
+4. If prompted, reconnect the data source using `Company_Data_PowerBi_Project.xlsx`.
+5. Navigate through the dashboard and explore the available visualizations.
+6. Apply different slicers to analyze specific employee groups.
+7. Click **Clear All Slicers** to reset the filters.
 
-> The exact data-source path configured inside a PBIX file can depend on the computer where it was created. If Power BI cannot locate the workbook automatically, update the source path in Power BI Desktop to the local copy of `Company_Data_PowerBi_Project.xlsx`.
+**Note:** If the source workbook cannot be located automatically, update the data source path through Power BI Desktop.
 
-## 📊 Data Source
+---
 
-**File:** `Company_Data_PowerBi_Project.xlsx`  
-**Worksheet:** `HR data`  
-**Records:** 1,470 employees  
-**Columns:** 24
+## 📁 Dataset Information
 
-The source includes fields such as employee number, attrition, business travel, age group, department, education field, gender, job role, marital status, age, monthly income, job satisfaction, work-life balance, and years of experience.
+| Property | Details |
+|:---|:---|
+| Dataset File | Company_Data_PowerBi_Project.xlsx |
+| Worksheet | HR data |
+| Total Records | 1,470 |
+| Total Columns | 24 |
+| Data Category | Human Resources |
 
-## 🔐 Data & Privacy
+The dataset contains employee-related information, including:
 
-This repository is intended for project demonstration and learning. Review the source workbook before publishing it publicly. Remove or anonymize any personal, confidential, or organization-sensitive information before sharing.
+- Employee Number
+- Attrition
+- Business Travel
+- Age Group
+- Department
+- Education Field
+- Gender
+- Job Role
+- Marital Status
+- Age
+- Monthly Income
+- Job Satisfaction
+- Work-Life Balance
+- Years of Experience
+
+---
+
+## 🔐 Data Privacy
+
+This project is intended for educational, analytical, and portfolio demonstration purposes.
+
+Please ensure that no confidential, personally identifiable, or organization-sensitive information is included when publishing the dataset or project files publicly.
+
+---
 
 ## 👨‍💻 Author
 
-**Jahir Mondal**  
+**Jahir Mondal**
 
-<div align="center">
+📍 West Bengal, India
 
-**If you find this project useful, consider giving the repository a ⭐**
+<p align="center">
+  <strong>⭐ If you find this project useful, consider giving this repository a star!</strong>
+</p>
 
-</div>
+<p align="center">
+  Made with ❤️ using Microsoft Power BI
+</p>
