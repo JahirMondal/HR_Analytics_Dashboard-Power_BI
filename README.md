@@ -18,7 +18,7 @@ The report includes interactive slicers, KPI cards, and visual analysis across a
 
 ## 🖥️ Dashboard Preview
 
-![HR Analytics Dashboard](assets/Powerbi_dashboard.webp)
+![HR Analytics Dashboard](Powerbi_dashboard.jpeg)
 
 ## 🎯 Key Performance Indicators
 
