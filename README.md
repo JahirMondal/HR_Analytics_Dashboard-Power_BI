@@ -46,7 +46,7 @@ The supplied Excel workbook contains **1,470 employee records**. Across the full
 
 **Important:** The dashboard KPIs and the dataset-wide figures above represent different scopes. The dashboard screenshot is filtered to Male + High School; the dataset-wide figures are calculated from all rows in the Excel source.
 
-![KPI cards](assets/KPIs_powerbi.webp)
+![KPI cards](KPIs_powerbi.jpeg)
 
 ## 📈 Dashboard Analysis
 
@@ -59,7 +59,7 @@ The report contains visual sections for:
 - **Job Satisfaction Rating** — displays satisfaction ratings by job role.
 - **Attrition by Education Field** — compares attrition across education fields.
 
-![Charts and Data Visuals](assets/Charts%20%26%20Data%20Visuals_pb.webp)
+![Charts and Data Visuals](Charts%20%26%20Data%20Visuals_pb.jpeg)
 
 ## 🎛️ Interactive Filters & Slicers
 
