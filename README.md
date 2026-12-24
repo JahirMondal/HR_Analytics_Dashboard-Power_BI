@@ -103,7 +103,7 @@ The dashboard includes interactive slicers that allow users to explore specific 
 ### Additional Filters
 
 <p align="center">
-  <img src="Slicers_pb_2.jpeg" width="85%" alt="Gender, Marital Status and Business Travel Filters" />
+  <img src="Slicers_pb_2.jpeg" width="40%" alt="Gender, Marital Status and Business Travel Filters" />
 </p>
 
 ### 🔄 Clear All Slicers
@@ -111,7 +111,7 @@ The dashboard includes interactive slicers that allow users to explore specific 
 A dedicated **Clear All Slicers** button allows users to reset the applied filters and return to the default dashboard view.
 
 <p align="center">
-  <img src="Macro_pb.jpeg" width="85%" alt="Clear All Slicers Button" />
+  <img src="Macro_pb.jpeg" width="40%" alt="Clear All Slicers Button" />
 </p>
 
 ---
@@ -212,8 +212,4 @@ Please ensure that no confidential, personally identifiable, or organization-sen
 
 <p align="center">
   <strong>⭐ If you find this project useful, consider giving this repository a star!</strong>
-</p>
-
-<p align="center">
-  Made with ❤️ using Microsoft Power BI
 </p>
